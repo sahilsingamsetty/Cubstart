@@ -26,6 +26,7 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		A9C9EA682E7243B7004A7ECD /* HW1Starter.xctestplan */ = {isa = PBXFileReference; lastKnownFileType = text; path = HW1Starter.xctestplan; sourceTree = "<group>"; };
 		E8013ACD2C8E51CE00AA4F20 /* HW1Starter.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HW1Starter.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		E8013AD02C8E51CE00AA4F20 /* HW1StarterApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HW1StarterApp.swift; sourceTree = "<group>"; };
 		E8013AD42C8E51CF00AA4F20 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
@@ -56,6 +57,7 @@
 		E8013AC42C8E51CE00AA4F20 = {
 			isa = PBXGroup;
 			children = (
+				A9C9EA682E7243B7004A7ECD /* HW1Starter.xctestplan */,
 				E8013ACF2C8E51CE00AA4F20 /* HW1Starter */,
 				E8013AE02C8E51CF00AA4F20 /* HW1StarterTests */,
 				E8013ACE2C8E51CE00AA4F20 /* Products */,
